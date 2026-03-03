@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sasha Villemiane — Portfolio</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <nav id="navbar">
+      <div class="nav-logo">PortFolio - Sasha Villemiane</div>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#experience">Expériences</a></li>
+        <li><a href="#education">Formation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-tag">Développeur · Étudiant Epitech</p>
+        <h1>Sasha<br /><span class="accent">Villemiane</span></h1>
+        <p class="hero-desc">
+          Passionné par l'informatique, je conçois des solutions techniques
+          avec rigueur et créativité. Toujours en quête de nouveaux défis.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn-primary">Me contacter</a>
+          <a href="#experience" class="btn-ghost">Mes expériences</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="blob"></div>
+        <div class="code-card">
+          <span class="code-line"><span class="kw">const</span> dev = {</span>
+          <span class="code-line pad">name: <span class="str">"Sasha"</span>,</span>
+          <span class="code-line pad">stack: [<span class="str">"JS"</span>, <span class="str">"Python"</span>, <span class="str">"Rust"</span>],</span>
+          <span class="code-line pad">school: <span class="str">"Epitech"</span>,</span>
+          <span class="code-line pad">open: <span class="kw">true</span></span>
+          <span class="code-line">}</span>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down">↓</a>
+    </section>
+
+    <section id="about">
+      <div class="container" data-aos="fade-up">
+        <span class="section-tag">01 / À propos</span>
+        <h2>Qui suis-je ?</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Je m'appelle Sasha, j'ai 18 ans et je suis fortement attiré par
+              les métiers de l'informatique. Mes précédentes expériences m'ont
+              forgé une solide éthique de travail, une grande capacité
+              d'organisation et le goût du travail en équipe.
+            </p>
+            <p>
+              Ma patience et ma rigueur sont de véritables atouts pour analyser
+              des systèmes, résoudre des problèmes complexes ou développer de
+              nouvelles solutions. Communicatif, je m'intègre facilement au sein
+              d'une équipe technique.
+            </p>
+            <div class="soft-skills">
+              <span>Sérieux</span>
+              <span>Autonome</span>
+              <span>Polyvalent</span>
+              <span>Esprit d'initiative</span>
+              <span>Adaptable</span>
+              <span>Esprit d'équipe</span>
+            </div>
+          </div>
+          <div class="about-info">
+            <div class="info-card">
+              <div class="info-item">
+                <span class="info-label">Localisation</span>
+                <span>Le Cailar, 30740</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">École</span>
+                <span>Epitech Montpellier</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Langues</span>
+                <span>FR · EN · ES</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Permis</span>
+                <span>B</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <span class="section-tag" data-aos="fade-up">02 / Compétences</span>
+        <h2 data-aos="fade-up">Stack technique</h2>
+        <div class="skills-categories">
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="0">
+            <h3>Langages</h3>
+            <div class="skill-list">
+              <div class="skill-item"><span class="skill-icon">⟨/⟩</span>HTML</div>
+              <div class="skill-item"><span class="skill-icon">✦</span>CSS</div>
+              <div class="skill-item"><span class="skill-icon">JS</span>JavaScript</div>
+              <div class="skill-item"><span class="skill-icon">⚛</span>React</div>
+              <div class="skill-item"><span class="skill-icon">🐍</span>Python</div>
+              <div class="skill-item"><span class="skill-icon">⚙</span>Rust</div>
+              <div class="skill-item"><span class="skill-icon">☕</span>Java</div>
+              <div class="skill-item"><span class="skill-icon">⬡</span>Node.js</div>
+            </div>
+          </div>
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+            <h3>Outils & Logiciels</h3>
+            <div class="skill-list">
+              <div class="skill-item"><span class="skill-icon">⌥</span>Git</div>
+              <div class="skill-item"><span class="skill-icon">◈</span>VSCode</div>
+              <div class="skill-item"><span class="skill-icon">◻</span>Vim</div>
+            </div>
+          </div>
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+            <h3>Cybersécurité</h3>
+            <div class="skill-list">
+              <div class="skill-item"><span class="skill-icon">🛡</span>BurpSuite</div>
+              <div class="skill-item"><span class="skill-icon">🔍</span>Nmap</div>
+              <div class="skill-item"><span class="skill-icon">💧</span>Hydra</div>
+              <div class="skill-item"><span class="skill-icon">🗃</span>SqlMap</div>
+              <div class="skill-item"><span class="skill-icon">⚠</span>OWASP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <span class="section-tag" data-aos="fade-up">03 / Expériences</span>
+        <h2 data-aos="fade-up">Parcours & Projets</h2>
+
+        <p class="tl-subtitle" data-aos="fade-up">Expériences professionnelles</p>
+        <div class="timeline">
+
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="tl-date">2025 — 2026</div>
+            <div class="tl-card">
+              <div class="tl-header">
+                <h3>BDE Epitech</h3>
+                <span class="tl-badge">Vie associative</span>
+              </div>
+              <p>
+                Développement d'un site vitrine et d'une application React full
+                stack destinée aux étudiants. Organisation intense entre école,
+                vie associative et vie personnelle.
+              </p>
+              <div class="tl-tags">
+                <span>React</span><span>Full Stack</span><span>Node.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+            <div class="tl-date">2023 — 2025</div>
+            <div class="tl-card">
+              <div class="tl-header">
+                <h3>Pomponette Lunel</h3>
+                <span class="tl-badge">Poste polyvalent</span>
+              </div>
+              <p>
+                Poste polyvalent : cuisinier et vendeur en contact direct avec
+                la clientèle. Développement d'un site web vitrine et d'un
+                programme de défilement d'image intelligent sur Raspberry Pi 4.
+              </p>
+              <div class="tl-tags">
+                <span>Raspberry Pi</span><span>Web</span><span>Python</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+            <div class="tl-date">2022</div>
+            <div class="tl-card">
+              <div class="tl-header">
+                <h3>Wasabi Artwork</h3>
+                <span class="tl-badge">Stage</span>
+              </div>
+              <p>
+                Développement et confection de produits, outils, logiciels et
+                sites web pour des clients. Apprentissage de WordPress, React
+                et de l'environnement Linux.
+              </p>
+              <div class="tl-tags">
+                <span>WordPress</span><span>React</span><span>Linux</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="tl-subtitle" data-aos="fade-up" style="margin-top: 3.5rem;">Projets personnels</p>
+        <div class="timeline">
+
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="tl-date">2025 — 2026</div>
+            <div class="tl-card">
+              <div class="tl-header">
+                <h3>Etodo</h3>
+                <span class="tl-badge tl-badge--school">Projet scolaire</span>
+              </div>
+              <p>
+                Recréation d'un gestionnaire de tâches type Trello, fait maison.
+                Architecture complète avec Docker, back-end et front-end séparés
+                chacun avec leurs propres frameworks. Gestion de boards, colonnes
+                et cartes en temps réel.
+              </p>
+              <div class="tl-tags">
+                <span>Docker</span><span>React</span><span>Node.js</span><span>REST API</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+            <div class="tl-date">2023 — 2025</div>
+            <div class="tl-card">
+              <div class="tl-header">
+                <h3>Visualisateur d'images</h3>
+                <span class="tl-badge tl-badge--perso">Projet perso</span>
+              </div>
+              <p>
+                Programme de défilement d'images intelligent avec interface
+                d'administration pour importer des images et configurer le temps
+                d'affichage de chacune. Déployé sur Raspberry Pi 4 pour un usage
+                en vitrine physique.
+              </p>
+              <div class="tl-tags">
+                <span>Python</span><span>Raspberry Pi</span><span>UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+            <div class="tl-date">2025</div>
+            <div class="tl-card">
+              <div class="tl-header">
+                <h3>Antivirus Scanner</h3>
+                <span class="tl-badge tl-badge--perso">Projet perso</span>
+              </div>
+              <p>
+                Programme Python qui analyse un fichier et détermine s'il est
+                potentiellement malveillant. Détection basée sur les signatures,
+                heuristiques et comparaison avec des bases de données de malwares
+                connus.
+              </p>
+              <div class="tl-tags">
+                <span>Python</span><span>Cybersécurité</span><span>Analyse statique</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <span class="section-tag" data-aos="fade-up">04 / Formation</span>
+        <h2 data-aos="fade-up">Éducation</h2>
+        <div class="edu-grid">
+          <div class="edu-card" data-aos="fade-up" data-aos-delay="0">
+            <span class="edu-year">2025 — 2026</span>
+            <h3>Epitech Montpellier</h3>
+            <p>1ère Année de Bachelor en Informatique</p>
+            <div class="edu-tag">Actuellement</div>
+          </div>
+          <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="edu-year">2022 — 2025</span>
+            <h3>Institut Emmanuel Dalzon</h3>
+            <p>Baccalauréat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container" data-aos="fade-up">
+        <span class="section-tag">05 / Contact</span>
+        <h2>Travaillons ensemble</h2>
+        <p class="contact-intro">
+          Disponible pour des projets, stages ou opportunités. N'hésitez pas à
+          me contacter.
+        </p>
+        <div class="contact-grid">
+          <a href="mailto:sasha.villemiane@epitech.eu" class="contact-card">
+            <div class="contact-icon">✉</div>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">sasha.villemiane@epitech.eu</span>
+          </a>
+          <a href="tel:0769698833" class="contact-card">
+            <div class="contact-icon">📞</div>
+            <span class="contact-label">Téléphone</span>
+            <span class="contact-value">07.69.69.88.33</span>
+          </a>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <span class="contact-label">Localisation</span>
+            <span class="contact-value">Montpellier, 34000</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Sasha Villemiane</span>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
